@@ -32,15 +32,12 @@ class HomeScreen extends StatelessWidget {
           ),
           BuildCategoryItem(
             categoryName: 'Family',
-            categoryColor: HexColor('0xFFFFD54F'),
+            categoryColor: Colors.teal,
             tapFunction: () {
               Navigator.pushNamed(
                 context,
                 AppRoutes.family,
-                arguments: {
-                  'title': 'Family Members',
-                  'color': HexColor('0xFFFFD54F'),
-                },
+                arguments: {'title': 'Family Members', 'color': Colors.teal},
               );
             },
           ),

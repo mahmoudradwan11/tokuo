@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:tokuo/Lists/family.dart';
+import 'package:tokuo/components/build_sperated_list.dart';
 
 class FamilyScreen extends StatelessWidget {
   const FamilyScreen({super.key, required this.title, required this.backColor});
@@ -14,6 +16,7 @@ class FamilyScreen extends StatelessWidget {
         centerTitle: true,
         title: Text(title, style: TextStyle(color: Colors.white)),
       ),
+      body: BuildSperatedList(list: familyMembers),
     );
   }
 }

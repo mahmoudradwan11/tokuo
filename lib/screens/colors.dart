@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:tokuo/Lists/colors.dart';
+import 'package:tokuo/components/build_sperated_list.dart';
 
 class ColorsScreen extends StatelessWidget {
   const ColorsScreen({super.key, required this.title, required this.backColor});
@@ -13,6 +15,7 @@ class ColorsScreen extends StatelessWidget {
         centerTitle: true,
         title: Text(title, style: TextStyle(color: Colors.white)),
       ),
+      body: BuildSperatedList(list: colors),
     );
   }
 }

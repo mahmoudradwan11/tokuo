@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:tokuo/Lists/phrases.dart';
+import 'package:tokuo/components/build_shared_ui_item.dart';
+import 'package:tokuo/components/build_sperated_list.dart';
 
 class PhrasesScreen extends StatelessWidget {
   const PhrasesScreen({
@@ -18,6 +21,7 @@ class PhrasesScreen extends StatelessWidget {
         centerTitle: true,
         title: Text(title, style: TextStyle(color: Colors.white)),
       ),
+      body: BuildSperatedList(list:phrases),
     );
   }
 }
