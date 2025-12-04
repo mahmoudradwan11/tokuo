@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class ColorsScreen extends StatelessWidget {
-  const ColorsScreen({super.key, required this.title,required this.backColor});
+  const ColorsScreen({super.key, required this.title, required this.backColor});
   final String title;
   final Color backColor;
   @override
@@ -11,7 +11,7 @@ class ColorsScreen extends StatelessWidget {
         foregroundColor: Colors.white,
         backgroundColor: backColor,
         centerTitle: true,
-        title: Text(title, style: TextStyle(color: Colors.white),),
+        title: Text(title, style: TextStyle(color: Colors.white)),
       ),
     );
   }

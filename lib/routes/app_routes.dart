@@ -1,4 +1,4 @@
-class AppRoutes{
+class AppRoutes {
   static const home = '/';
   static const numbers = '/numbers';
   static const family = '/family';

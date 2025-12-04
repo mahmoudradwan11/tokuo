@@ -1,7 +1,12 @@
 import 'package:flutter/material.dart';
 
 class BuildCategoryItem extends StatelessWidget {
-  BuildCategoryItem({this.categoryName,this.categoryColor,required this.tapFunction,super.key});
+  BuildCategoryItem({
+    this.categoryName,
+    this.categoryColor,
+    required this.tapFunction,
+    super.key,
+  });
   String? categoryName;
   Color? categoryColor;
   VoidCallback? tapFunction;
@@ -15,7 +20,10 @@ class BuildCategoryItem extends StatelessWidget {
         height: 65,
         width: double.infinity,
         color: categoryColor!,
-        child: Text(categoryName!,style: TextStyle(color: Colors.white,fontSize: 25),),
+        child: Text(
+          categoryName!,
+          style: TextStyle(color: Colors.white, fontSize: 25),
+        ),
       ),
     );
   }

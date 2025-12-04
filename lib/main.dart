@@ -4,12 +4,15 @@ import 'package:tokuo/routes/app_routes.dart';
 import 'package:tokuo/routes/route_generator.dart';
 
 void main() {
-  SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
-    statusBarColor: Colors.transparent,
-    statusBarIconBrightness: Brightness.dark,
-  ));
+  SystemChrome.setSystemUIOverlayStyle(
+    const SystemUiOverlayStyle(
+      statusBarColor: Colors.transparent,
+      statusBarIconBrightness: Brightness.dark,
+    ),
+  );
   runApp(const Tokuo());
 }
+
 class Tokuo extends StatelessWidget {
   const Tokuo({super.key});
 

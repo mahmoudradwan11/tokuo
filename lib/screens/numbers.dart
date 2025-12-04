@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 
 class NumbersScreen extends StatelessWidget {
-  const NumbersScreen({super.key, required this.title,required this.backColor});
+  const NumbersScreen({
+    super.key,
+    required this.title,
+    required this.backColor,
+  });
   final String title;
   final Color backColor;
 
@@ -12,7 +16,7 @@ class NumbersScreen extends StatelessWidget {
         foregroundColor: Colors.white,
         backgroundColor: backColor,
         centerTitle: true,
-        title: Text(title, style: TextStyle(color: Colors.white),),
+        title: Text(title, style: TextStyle(color: Colors.white)),
       ),
     );
   }
