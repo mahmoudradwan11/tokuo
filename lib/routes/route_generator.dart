@@ -12,28 +12,28 @@ class RouteGenerator {
       case AppRoutes.home:
         return MaterialPageRoute(builder: (_) => const HomeScreen());
       case AppRoutes.numbers:
-        final args = settings.arguments as Map<String, dynamic>;
+        final args = settings.arguments as Data;
         return MaterialPageRoute(
           builder: (_) =>
-              NumbersScreen(title: args['title'], backColor: args['color']),
+              NumbersScreen(title: args.title, backColor: args.color),
         );
       case AppRoutes.family:
-        final args = settings.arguments as Map<String, dynamic>;
+        final args = settings.arguments as Data;
         return MaterialPageRoute(
           builder: (_) =>
-              FamilyScreen(title: args['title'], backColor: args['color']),
+              FamilyScreen(title: args.title, backColor: args.color),
         );
       case AppRoutes.colors:
-        final args = settings.arguments as Map<String, dynamic>;
+        final args = settings.arguments as Data;
         return MaterialPageRoute(
           builder: (_) =>
-              ColorsScreen(title: args['title'], backColor: args['color']),
+              ColorsScreen(title: args.title, backColor: args.color),
         );
       case AppRoutes.phrases:
-        final args = settings.arguments as Map<String, dynamic>;
+        final args = settings.arguments as Data;
         return MaterialPageRoute(
           builder: (_) =>
-              PhrasesScreen(title: args['title'], backColor: args['color']),
+              PhrasesScreen(title: args.title, backColor: args.color),
         );
       default:
         return unDefinedRoute();
@@ -48,4 +48,9 @@ class RouteGenerator {
       ),
     );
   }
+}
+class Data{
+  final String title;
+  final Color color;
+  Data({required this.title, required this.color});
 }

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:hexcolor/hexcolor.dart';
 import 'package:tokuo/components/build_cate_item.dart';
 import 'package:tokuo/routes/app_routes.dart';
+import 'package:tokuo/routes/route_generator.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -23,10 +24,10 @@ class HomeScreen extends StatelessWidget {
               Navigator.pushNamed(
                 context,
                 AppRoutes.numbers,
-                arguments: {
-                  'title': 'Numbers',
-                  'color': HexColor('0xFF1565C0'),
-                },
+                arguments:Data(
+                  color: HexColor('0xFF1565C0'),
+                  title: 'Numbers',
+                ),
               );
             },
           ),
@@ -37,7 +38,7 @@ class HomeScreen extends StatelessWidget {
               Navigator.pushNamed(
                 context,
                 AppRoutes.family,
-                arguments: {'title': 'Family Members', 'color': Colors.teal},
+                arguments:Data(title: 'Family', color: Colors.teal),
               );
             },
           ),
@@ -48,7 +49,10 @@ class HomeScreen extends StatelessWidget {
               Navigator.pushNamed(
                 context,
                 AppRoutes.colors,
-                arguments: {'title': 'Colors', 'color': HexColor('0xFF607D8B')},
+                arguments: Data(
+                  title: 'Colors',
+                  color: HexColor('0xFF607D8B'),
+                ),
               );
             },
           ),
@@ -59,10 +63,10 @@ class HomeScreen extends StatelessWidget {
               Navigator.pushNamed(
                 context,
                 AppRoutes.phrases,
-                arguments: {
-                  'title': 'Phrases',
-                  'color': HexColor('0xFFFF8A65'),
-                },
+                arguments: Data(
+                  title: 'Phrases',
+                  color: HexColor('0xFFFF8A65'),
+                ),
               );
             },
           ),
